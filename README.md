@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @leikenghou
-- 🎮 Spare time: Modded Minecraft, FPS, 3A games
-- 💚 INFP-O-H
+- 🎮 Modded Minecraft, FPS, 3A games
 - 📖 JiNan University
 <!---
 leikenghou/leikenghou is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
